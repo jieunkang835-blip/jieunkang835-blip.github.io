@@ -22,15 +22,12 @@ assets/images/pub-*.svg             ← 논문 썸네일 5개
 
 ## 배포 (GitHub Pages)
 
-사이트 파일은 https://github.com/jieunkang835-blip/website 저장소의 `main` 브랜치에 있습니다.
+- 사이트 주소: **https://jieunkang835-blip.github.io**
+- 저장소: https://github.com/jieunkang835-blip/jieunkang835-blip.github.io (`main` 브랜치)
 
-1. **jieunkang835-blip 계정으로** 로그인해 저장소의 **Settings → Pages**에 들어갑니다.
-   (Pages 설정은 저장소 소유자/관리자만 바꿀 수 있습니다.)
-2. Source를 `Deploy from a branch`, Branch를 `main` / `(root)`로 지정하고 **Save**를 누릅니다.
-3. 1–2분 뒤 **https://jieunkang835-blip.github.io/website/** 에서 사이트가 보입니다.
-
-주소 끝의 `/website` 없이 `https://jieunkang835-blip.github.io`로 쓰고 싶다면,
-**Settings → General**에서 저장소 이름을 `jieunkang835-blip.github.io`로 바꾸면 됩니다(페이지는 그대로 동작합니다).
+GitHub Pages가 켜져 있어서(Settings → Pages: `main` / `(root)`), `main` 브랜치에 수정 사항을 올리면 1–2분 뒤 사이트에 자동으로 반영됩니다.
+저장소 이름을 `jieunkang835-blip.github.io`로 유지해야 주소 뒤에 다른 경로가 붙지 않습니다.
+(Pages 설정과 저장소 이름은 저장소 소유자 계정만 바꿀 수 있습니다.)
 
 ### 수정 사항 올리기
 
