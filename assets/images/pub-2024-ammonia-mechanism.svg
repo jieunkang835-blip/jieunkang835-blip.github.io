@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-labelledby="title-pub-2024-ammonia-mechanism">
+  <title id="title-pub-2024-ammonia-mechanism">Dense reaction network reduced by a neural network to a compact global mechanism for an ammonia flame</title>
+  <defs>
+    <radialGradient id="am-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FDC450" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FDC450" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="280" rx="14" fill="#F4F7FB"/>
+
+  <!-- detailed mechanism: a dense reaction network -->
+  <path d="M77.6 195.6L89.5 170.4M77.6 195.6L108.9 189.6M77.6 195.6L57.1 174M77.6 195.6L73.3 162M77.6 195.6L58.2 196.8M60.3 86.4L77.6 118.8M60.3 86.4L53.8 116.4M60.3 86.4L90.6 79.2M89.5 170.4L108.9 189.6M89.5 170.4L73.3 162M89.5 170.4L77.6 139.2M89.5 170.4L93.8 128.4M77.6 118.8L101.4 98.4M77.6 118.8L53.8 116.4M77.6 118.8L77.6 139.2M77.6 118.8L93.8 128.4M77.6 118.8L90.6 79.2M56 135.6L34.4 146.4M56 135.6L73.3 162M56 135.6L37.6 122.4M56 135.6L53.8 116.4M56 135.6L77.6 139.2M56 135.6L93.8 128.4M101.4 98.4L93.8 128.4M101.4 98.4L90.6 79.2M106.8 145.2L124 123.6M106.8 145.2L73.3 162M106.8 145.2L117.6 164.4M106.8 145.2L131.6 142.8M106.8 145.2L77.6 139.2M106.8 145.2L93.8 128.4M108.9 189.6L117.6 164.4M124 123.6L131.6 142.8M124 123.6L93.8 128.4M34.4 146.4L37.6 122.4M34.4 146.4L38.7 172.8M57.1 174L73.3 162M57.1 174L38.7 172.8M57.1 174L77.6 139.2M57.1 174L58.2 196.8M73.3 162L38.7 172.8M73.3 162L77.6 139.2M73.3 162L58.2 196.8M73.3 162L93.8 128.4M37.6 122.4L53.8 116.4M37.6 122.4L77.6 139.2M53.8 116.4L77.6 139.2M117.6 164.4L131.6 142.8M38.7 172.8L58.2 196.8M131.6 142.8L93.8 128.4M77.6 139.2L93.8 128.4" fill="none" stroke="#C9D2DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#6CACE4">
+    <circle cx="77.6" cy="195.6" r="4.5"/>
+    <circle cx="60.3" cy="86.4" r="4.5"/>
+    <circle cx="89.5" cy="170.4" r="4.5"/>
+    <circle cx="77.6" cy="118.8" r="4.5"/>
+    <circle cx="56" cy="135.6" r="4.5"/>
+    <circle cx="101.4" cy="98.4" r="4.5"/>
+    <circle cx="106.8" cy="145.2" r="4.5"/>
+    <circle cx="108.9" cy="189.6" r="4.5"/>
+    <circle cx="124" cy="123.6" r="4.5"/>
+    <circle cx="34.4" cy="146.4" r="4.5"/>
+    <circle cx="57.1" cy="174" r="4.5"/>
+    <circle cx="73.3" cy="162" r="6"/>
+    <circle cx="37.6" cy="122.4" r="4.5"/>
+    <circle cx="53.8" cy="116.4" r="4.5"/>
+    <circle cx="117.6" cy="164.4" r="4.5"/>
+    <circle cx="38.7" cy="172.8" r="4.5"/>
+    <circle cx="131.6" cy="142.8" r="4.5"/>
+    <circle cx="77.6" cy="139.2" r="6"/>
+    <circle cx="58.2" cy="196.8" r="4.5"/>
+    <circle cx="93.8" cy="128.4" r="6"/>
+    <circle cx="90.6" cy="79.2" r="4.5"/>
+  </g>
+
+  <!-- flow arrow, passing through the machine-learning module -->
+  <path d="M144 138H232" fill="none" stroke="#0072CE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M240 138L230 132.5V143.5Z" fill="#0072CE" stroke="#0072CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- machine learning: a small neural network -->
+  <rect x="157" y="109" width="58" height="58" rx="12" fill="#FFFFFF" stroke="#0072CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M172 125L186 125M172 125L186 138M172 125L186 151M172 138L186 125M172 138L186 138M172 138L186 151M172 151L186 125M172 151L186 138M172 151L186 151M186 125L200 131.5M186 125L200 144.5M186 138L200 131.5M186 138L200 144.5M186 151L200 131.5M186 151L200 144.5" fill="none" stroke="#6CACE4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0072CE">
+    <circle cx="172" cy="125" r="3.8"/>
+    <circle cx="172" cy="138" r="3.8"/>
+    <circle cx="172" cy="151" r="3.8"/>
+    <circle cx="186" cy="125" r="3.8"/>
+    <circle cx="186" cy="138" r="3.8"/>
+    <circle cx="186" cy="151" r="3.8"/>
+    <circle cx="200" cy="131.5" r="3.8"/>
+    <circle cx="200" cy="144.5" r="3.8"/>
+  </g>
+
+  <!-- global mechanism: a few bold species and steps -->
+  <path d="M273 112L295 154L255 152Z" fill="none" stroke="#022169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#022169">
+    <circle cx="273" cy="112" r="8.5"/>
+    <circle cx="295" cy="154" r="8.5"/>
+    <circle cx="255" cy="152" r="8.5"/>
+  </g>
+
+  <!-- ammonia flame on a burner -->
+  <ellipse cx="340" cy="125.7" rx="36" ry="69.4" fill="url(#am-glow)"/>
+  <path d="M332 184C318 167.9 315 134.4 325 105.9C330 89.8 337 74.9 340 60C343 74.9 350 89.8 355 105.9C365 134.4 362 167.9 348 184Z" fill="#FDC450" stroke="#FDC450" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M333.5 184C334.5 162.9 337 141.8 340 125.7C343 141.8 345.5 162.9 346.5 184Z" fill="#F9564F" stroke="#F9564F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="331" y="184" width="18" height="28" fill="#6CACE4" fill-opacity="0.35" stroke="#022169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="318" y="212" width="44" height="9" rx="3" fill="#022169" stroke="#022169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="319" y="202" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#022169">NH<tspan font-size="70%" dy="4">3</tspan></text>
+</svg>

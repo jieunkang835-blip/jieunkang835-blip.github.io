@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-labelledby="title-pub-2025-hexane-pyrolysis">
+  <title id="title-pub-2025-hexane-pyrolysis">n-Hexane pyrolysis in a heated tube reactor, with a neural network trained as its surrogate model</title>
+  <defs>
+    <radialGradient id="hx-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FDC450" stop-opacity="1"/>
+      <stop offset="0.4" stop-color="#FDC450" stop-opacity="0.95"/>
+      <stop offset="0.75" stop-color="#F9564F" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F9564F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="280" rx="14" fill="#F4F7FB"/>
+  <!-- surrogate model: feed-forward neural network -->
+  <path d="M137,56 L179,44 M137,56 L179,68 M137,56 L179,92 M137,56 L179,116 M137,80 L179,44 M137,80 L179,68 M137,80 L179,92 M137,80 L179,116 M137,104 L179,44 M137,104 L179,68 M137,104 L179,92 M137,104 L179,116 M179,44 L221,44 M179,44 L221,68 M179,44 L221,92 M179,44 L221,116 M179,68 L221,44 M179,68 L221,68 M179,68 L221,92 M179,68 L221,116 M179,92 L221,44 M179,92 L221,68 M179,92 L221,92 M179,92 L221,116 M179,116 L221,44 M179,116 L221,68 M179,116 L221,92 M179,116 L221,116 M221,44 L263,68 M221,44 L263,92 M221,68 L263,68 M221,68 L263,92 M221,92 L263,68 M221,92 L263,92 M221,116 L263,68 M221,116 L263,92" fill="none" stroke="#C9D2DE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="137" cy="56" r="9" fill="#FFFFFF" stroke="#022169"/>
+    <circle cx="137" cy="80" r="9" fill="#FFFFFF" stroke="#022169"/>
+    <circle cx="137" cy="104" r="9" fill="#FFFFFF" stroke="#022169"/>
+    <circle cx="179" cy="44" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="179" cy="68" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="179" cy="92" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="179" cy="116" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="221" cy="44" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="221" cy="68" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="221" cy="92" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="221" cy="116" r="9" fill="#6CACE4" fill-opacity="0.5" stroke="#0072CE"/>
+    <circle cx="263" cy="68" r="9" fill="#0072CE" stroke="#022169"/>
+    <circle cx="263" cy="92" r="9" fill="#0072CE" stroke="#022169"/>
+  </g>
+  <text x="290" y="86" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#022169">ANN</text>
+  <!-- reactor model -> ANN (training) -->
+  <path d="M200,165 V142" fill="none" stroke="#0072CE" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200,133 L205,141 L195,141 Z" fill="#0072CE" stroke="#0072CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- tube furnace: insulated body, hot chamber, reactor tube -->
+  <rect x="152" y="172" width="96" height="68" rx="12" fill="#6CACE4" fill-opacity="0.35" stroke="#022169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="163" y="183" width="74" height="46" rx="6" fill="#FFFFFF"/>
+  <path d="M130,194 H270 A5,12 0 0 1 270,218 H130 A5,12 0 0 1 130,194 Z" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="206" rx="39" ry="24" fill="url(#hx-glow)"/>
+  <path d="M130,194 H270 A5,12 0 0 1 270,218 H130 A5,12 0 0 1 130,194 Z" fill="none" stroke="#022169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="130" cy="206" rx="5" ry="12" fill="#6CACE4" fill-opacity="0.45" stroke="#022169" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- n-hexane feed: six-carbon skeletal chain -->
+  <path d="M28,209.8 L41,202.2 L54,209.8 L67,202.2 L80,209.8 L93,202.2" fill="none" stroke="#022169" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="61" y="187" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#022169">C<tspan font-size="70%" dy="4">6</tspan><tspan dy="-4">H</tspan><tspan font-size="70%" dy="4">14</tspan></text>
+  <!-- flow: feed in, products out -->
+  <path d="M101,206 H112" fill="none" stroke="#0072CE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120,206 L112,201 L112,211 Z" fill="#0072CE" stroke="#0072CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M283,206 H293" fill="none" stroke="#0072CE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M301,206 L293,201 L293,211 Z" fill="#0072CE" stroke="#0072CE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- lighter cracking products: short skeletal chains, same bond geometry and phase as n-hexane; one terminal C=C each -->
+  <g fill="none" stroke="#022169" stroke-linecap="round" stroke-linejoin="round">
+    <!-- propene -->
+    <path d="M319,189.8 L332,182.2 L345,189.8" stroke-width="3"/>
+    <path d="M323.73,193.41 L332.83,188.09" stroke-width="2"/>
+    <!-- 1-butene -->
+    <path d="M319,209.8 L332,202.2 L345,209.8 L358,202.2" stroke-width="3"/>
+    <path d="M323.73,213.41 L332.83,208.09" stroke-width="2"/>
+    <!-- propene -->
+    <path d="M319,229.8 L332,222.2 L345,229.8" stroke-width="3"/>
+    <path d="M323.73,233.41 L332.83,228.09" stroke-width="2"/>
+  </g>
+</svg>

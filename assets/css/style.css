@@ -1,0 +1,338 @@
+/* ------------------------------------------------------------------
+   Jieun Kang — personal academic website
+   Layout & palette follow a minimal academic-homepage style:
+   fixed blurred header, photo + intro, updates list, publication list.
+   Change --accent to recolor every link at once.
+------------------------------------------------------------------- */
+
+:root {
+    --grey: rgb(90, 90, 90);
+    --navy: rgb(2, 33, 105);
+    --accent: #F9564F;
+    --rule: #ddd;
+    --page-width: 1000px;
+    --header-height: 52px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-padding-top: calc(var(--header-height) + 12px);
+    -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+body {
+    margin: 0;
+    background: #fff;
+    color: var(--grey);
+    font-family: 'Source Sans 3', 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.35;
+    letter-spacing: 0.5px;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+b,
+strong {
+    font-weight: 500;
+}
+
+i {
+    font-style: italic;
+}
+
+sub {
+    line-height: 0;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
+
+h2 {
+    margin: 0.67em 0;
+    color: var(--navy);
+    font-size: 2em;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* ---------------------------- Header ---------------------------- */
+
+#header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    background-color: rgba(255, 255, 255, 0.7);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+}
+
+#header nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: var(--page-width);
+    height: var(--header-height);
+    margin: 0 auto;
+    border-bottom: 1px solid var(--rule);
+}
+
+#header a {
+    color: var(--grey);
+    font-weight: 300;
+    transition: color 0.3s ease;
+}
+
+#header a:hover,
+#header a:focus-visible {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+/* ---------------------------- Layout ---------------------------- */
+
+.container {
+    max-width: var(--page-width);
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+.section {
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+/* ---------------------------- Profile --------------------------- */
+
+.profile {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: calc(var(--header-height) + 46px) 30px 32px;
+    border-bottom: 1px solid var(--rule);
+}
+
+.profile-pic {
+    flex: 0 0 400px;
+}
+
+.profile-pic img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.profile-intro {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.profile-name {
+    margin: 0 0 10px;
+    color: var(--navy);
+    font-size: 3em;
+    font-weight: 400;
+    line-height: 1;
+    text-align: center;
+}
+
+.profile-intro p {
+    margin: 0 0 20px;
+}
+
+.profile-intro p:last-child {
+    margin-bottom: 0;
+}
+
+.profile-links a {
+    white-space: nowrap;
+}
+
+.profile-intro .profile-email {
+    color: var(--navy);
+    text-align: center;
+}
+
+/* ---------------------------- Updates --------------------------- */
+
+.updates {
+    margin: 0;
+    padding: 0 0 0 40px;
+    list-style: none;
+}
+
+.updates li {
+    margin: 0 0 7px;
+}
+
+.updates b {
+    color: rgb(60, 60, 60);
+}
+
+/* -------------------------- Publications ------------------------ */
+
+.paper {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 0 0 36px;
+}
+
+.paper-thumb {
+    display: block;
+    flex: 0 0 20em;
+    height: 14em;
+    margin-top: 4px;
+}
+
+.paper-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.paper-info {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.paper-info p {
+    margin: 0.2em 0;
+}
+
+.paper-title {
+    margin: 0 0 0.2em;
+    font-size: 1em;
+    font-weight: 400;
+    line-height: inherit;
+    text-wrap: pretty;
+}
+
+.paper-title a {
+    color: var(--navy);
+}
+
+.paper-authors b {
+    color: rgb(60, 60, 60);
+}
+
+/* --------------------------- Responsive ------------------------- */
+
+@media (max-width: 1040px) {
+    #header {
+        padding: 0 20px;
+    }
+
+    #header nav {
+        max-width: calc(var(--page-width) - 40px);
+    }
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .profile {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .profile-pic {
+        flex-basis: 340px;
+    }
+}
+
+@media (max-width: 760px) {
+    .profile {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding-top: calc(var(--header-height) + 28px);
+    }
+
+    .profile-pic {
+        flex: none;
+        width: min(320px, 80vw);
+    }
+
+    .profile-name {
+        font-size: 2.5em;
+    }
+
+    h2 {
+        font-size: 1.75em;
+    }
+
+    .updates {
+        padding-left: 0;
+    }
+
+    .updates li {
+        margin-bottom: 10px;
+    }
+
+    .paper {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .paper-thumb {
+        flex: none;
+        width: 100%;
+        max-width: 20em;
+        height: auto;
+        aspect-ratio: 10 / 7;
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .paper-thumb {
+        max-width: none;
+    }
+}
+
+/* ----------------------------- Print ---------------------------- */
+
+@media print {
+    #header {
+        display: none;
+    }
+
+    .profile {
+        padding-top: 0;
+    }
+
+    .paper {
+        break-inside: avoid;
+    }
+}
